@@ -5255,7 +5255,7 @@ Used by:
 * ordered-stream 0.2.0 (https://github.com/danieldg/ordered-stream)
 * parking 2.2.1 (https://github.com/smol-rs/parking)
 * pin-project-internal 1.1.13 (https://github.com/taiki-e/pin-project)
-* pin-project-lite 0.2.17 (https://github.com/taiki-e/pin-project-lite)
+* pin-project-lite 0.2.19 (https://github.com/taiki-e/pin-project-lite)
 * pin-project 1.1.13 (https://github.com/taiki-e/pin-project)
 * piper 0.2.5 (https://github.com/smol-rs/piper)
 * polling 3.11.0 (https://github.com/smol-rs/polling)
