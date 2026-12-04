@@ -262,10 +262,10 @@ docs/               this document, insights.md, cooperative-intersections.md (wi
 | tests | `tests/*.rs` | Regression tests, run by CI on Linux, macOS and Windows |
 | `weights` fuzz target | `fuzz/fuzz_targets/weights.rs` | Feeds arbitrary bytes to the weights loaders |
 
-The crate is edition 2024 and has four dependencies: `eframe` and `egui` 0.37, `serde`
+The crate is edition 2024 and has four dependencies: `eframe` and `egui` 0.38, `serde`
 and `serde_json`. The browser build adds two more, `web-time` and
 `wasm-bindgen-futures`. The crate has no features. Its one dev-dependency,
-`egui_kittest` 0.37, runs the app without a window for the tests (§10.3). The package
+`egui_kittest` 0.38, runs the app without a window for the tests (§10.3). The package
 published to crates.io holds only the library, the app, the weights files, the icon, the
 licenses and the README, so `bench`, `train`, the examples and the tests are not in it.
 
