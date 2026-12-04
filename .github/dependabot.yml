@@ -5,6 +5,12 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    groups:
+      # CodeQL stops with an error unless init and analyze are the same
+      # version, so its actions are updated in one pull request.
+      codeql-action:
+        patterns:
+          - "github/codeql-action*"
   - package-ecosystem: cargo
     directory: /
     schedule:
