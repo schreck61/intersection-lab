@@ -2635,16 +2635,12 @@ on the other at the same place, by the next vehicle to get there (§6.11).
 
 This section goes through every part of the window: what it shows, how to read it and
 which code produces it. The screenshots come from the desktop app in its default
-1600 × 1000 window (the smallest it allows is 1100 × 700). Most show version 0.5.1.
-Those of parts that changed since, such as the signal timing chart, which now draws
-yellow and all-red, were retaken with the code released as 0.6.0. Those of the failures
-at the cooperative crossing and of manual control come from the code that added them,
-and those of the *AI (Deep RL)* panel, the Deep RL and Hybrid controller brains and the
-controller comparison window from the code that retrained the networks on the
-calibrated model. The About window comes from version 0.8.3. They were taken with the
-scripted-screenshot settings of Appendix A, two simulated minutes into the default
-scenario unless a caption says otherwise. The browser version looks the same, without
-the *Save weights* buttons and training commands of the learning panels.
+1600 × 1000 window (the smallest it allows is 1100 × 700). They show the app after
+version 0.8.3, once it had moved to egui 0.38: every capture was taken again with that
+code, and a picture that came out the same as before was left as it was. They were taken
+with the scripted-screenshot settings of Appendix A, two simulated minutes into the
+default scenario unless a caption says otherwise. The browser version looks the same,
+without the *Save weights* buttons and training commands of the learning panels.
 
 #### The window at a glance
 
@@ -3072,8 +3068,8 @@ cooperative crossing has a chart of its own.
 **Vehicle experience** (the key numbers)
 
 <img src="images/architecture/kpis.png" width="378" alt="Vehicle experience: average
-control delay 11.2 s, 95th percentile 33 s, level of service B, 1,049 veh/h, 0.40 stops
-per vehicle, person delay 16.5 s, max delay 47 s, 94 g of CO₂ per vehicle and a 10.1 s
+control delay 10.9 s, 95th percentile 33 s, level of service B, 1,049 veh/h, 0.40 stops
+per vehicle, person delay 16.4 s, max delay 45 s, 94 g of CO₂ per vehicle and a 10.1 s
 pedestrian wait">
 
 | Number | Meaning |
@@ -3123,7 +3119,7 @@ values.
 
 <img src="images/architecture/breakdowns.png" width="378" alt="Average delay by
 approach, by movement and by vehicle class; westbound lefts have the longest average
-delay, 30.8 s">
+delay, 28.3 s">
 
 * **Average delay by approach:** the number in parentheses is how many vehicles
   finished on that approach.
@@ -3198,7 +3194,7 @@ doesn't fit the layout, they say that instead.
 
 <img src="images/architecture/selected-vehicle.png" width="378" alt="Selected vehicle
 #26, a car turning left southbound: stopped (desired 53 km/h), yielding right-of-way,
-68.4 s of delay, 1 stop, 50.6 s stopped, 22 mL of fuel, 1.4 occupants, not detected,
+68.1 s of delay, 1 stop, 50.3 s stopped, 22 mL of fuel, 1.4 occupants, not detected,
 yielding to #83">
 
 Click a vehicle on the canvas to see:
@@ -3290,8 +3286,8 @@ intersection. The panels start on the middle intersection, and the right panel g
 a selector and corridor totals:
 
 <img src="images/architecture/corridor-kpis.png" width="480" alt="Corridor
-measurements: intersection 2 of 3 selected, 68 main-road trips end to end with a
-135 s travel time, 1.51 stops and 42 s of delay per trip, then the selected
+measurements: intersection 2 of 3 selected, 74 main-road trips end to end with a
+127 s travel time, 1.12 stops and 33 s of delay per trip, then the selected
 intersection's measurements">
 
 * **◀ / ▶** choose the focused intersection, numbered west to east.
@@ -3312,16 +3308,15 @@ parts of the window change:
 
 | # | Region | What changes |
 |---|---|---|
-| 1 | Left panel | *Intersection manager* settings replace *Sensors* and *Operations* |
+| 1 | Left panel | *Intersection manager* settings, with their *Failures* group, replace *Sensors* and *Operations* |
 | 2 | Status overlay | The second line names the phase being served |
 | 3 | Legend | The reservation markers |
 | 4 | Bottom panel | Stop-line crossings by movement replace the signal timing |
 | 5 | Right panel | The manager panel and safety monitors replace the controller brain |
 
-This picture and the others of this section, except those under *Failures* below, were
-taken before a vehicle could be made to fail: the left panel now has a *Failures* group
-under the manager's settings, the legend two more entries and the right panel a
-*Failures* block under the safety monitors.
+The *Failures* group under the manager's settings, the legend's last two entries and
+the *Failures* block that the right panel has under the safety monitors are described
+under *Failures* below.
 
 **Intersection manager settings**
 
@@ -3833,7 +3828,7 @@ for a screenshot, writes it with `shot.rs` and exits. For example, the close-up 
 selected vehicle on the canvas (`selected-canvas`) came from:
 
 ```bash
-TS_SPEED=20 TS_SHOT_AFTER=120 TS_SELECT=26 TS_SCROLL=700 TS_SHOT=shot.png \
+TS_SPEED=20 TS_SHOT_AFTER=119.5 TS_SELECT=26 TS_SCROLL=700 TS_SHOT=shot.png \
   ./target/release/intersection-lab
 ```
 
@@ -3843,8 +3838,10 @@ Every capture used `TS_SPEED=20` and `TS_SHOT_AFTER=120` unless listed otherwise
 |---|---|
 | `overview`, `topbar-run`, `topbar-spawn`, `scenario`, `demand`, `timeline`, `kpis`, `charts` | none |
 | `sensors`, `operations`, `view` | `TS_SCROLL_LEFT=570` |
-| `breakdowns`, `brain-predictive`, `selected-canvas` | `TS_SELECT=26 TS_SCROLL=700` |
-| `selected-vehicle`, `benchmark-buttons` | `TS_SELECT=26 TS_SCROLL=1000` |
+| `breakdowns`, `brain-predictive` | `TS_SELECT=26 TS_SCROLL=700` |
+| `selected-canvas` | `TS_SELECT=26 TS_SCROLL=700 TS_SHOT_AFTER=119.5` |
+| `selected-vehicle` | `TS_SELECT=26 TS_SCROLL=1000 TS_SHOT_AFTER=119.5` |
+| `benchmark-buttons` | `TS_SELECT=26 TS_SCROLL=1000` |
 | `brain-rl`, `brain-hybrid` | `TS_CTRL=DeepRL` or `Hybrid`, `TS_SCROLL=700` |
 | `rl-panel`, `hybrid-panel` | `TS_CTRL=DeepRL` or `Hybrid`, `TS_SCROLL_LEFT=560` |
 | `overlays-canvas` | `TS_OVERLAYS=conflicts,paths,labels TS_COLOR=delay TS_ZOOM=2.2` |
@@ -3854,7 +3851,8 @@ Every capture used `TS_SPEED=20` and `TS_SHOT_AFTER=120` unless listed otherwise
 | `bench-window` | `TS_BENCH=controllers TS_SPEED=1 TS_SHOT_AFTER=20` |
 | `about-window` | `TS_ABOUT=1` |
 | `manual-control`, `sensor-view` | `TS_CTRL=Manual TS_VIEW=sensors TS_CHOOSE=3@100,1@107 TS_SHOT_AFTER=109` |
-| `coop`, `coop-manager`, `coop-view`, `coop-crossings` | `TS_LAYOUT=cooperative` |
+| `coop`, `coop-manager`, `coop-crossings` | `TS_LAYOUT=cooperative` |
+| `coop-view` | `TS_LAYOUT=cooperative TS_SCROLL_LEFT=420` |
 | `coop-manager-panel`, `coop-safety` | `TS_LAYOUT=cooperative TS_SCROLL=900` |
 | `coop-zoom` | `TS_LAYOUT=cooperative TS_OVERLAYS=conflicts,paths TS_ZOOM=2.2` |
 | `coop-compare` | `TS_LAYOUT=cooperative TS_TWIN=fcfs` |
