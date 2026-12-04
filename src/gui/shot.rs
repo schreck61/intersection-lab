@@ -60,11 +60,11 @@ pub fn write_png(path: &str, w: usize, h: usize, rgba: &[u8]) -> std::io::Result
 
 pub fn request(ctx: &egui::Context, path: String) {
     ctx.send_viewport_cmd(egui::ViewportCommand::Screenshot(egui::ScreenshotCallback::new(move |img| {
-        let mut rgba = Vec::with_capacity(img.pixels.len() * 4);
-        for p in &img.pixels {
+        let mut rgba = Vec::with_capacity(img.pixels().len() * 4);
+        for p in img.pixels() {
             rgba.extend_from_slice(&[p.r(), p.g(), p.b(), 255]);
         }
-        let _ = write_png(&path, img.size[0], img.size[1], &rgba);
+        let _ = write_png(&path, img.width(), img.height(), &rgba);
         std::process::exit(0);
     })));
 }
