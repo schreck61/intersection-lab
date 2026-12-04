@@ -16,3 +16,12 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
+    groups:
+      # eframe, egui and egui_kittest are released together and the crate
+      # builds only with all three at the same version: the app passes egui's
+      # types to eframe, and egui_kittest runs the app on the eframe it was
+      # built for. Their updates arrive in one pull request.
+      egui:
+        patterns:
+          - "eframe"
+          - "egui*"
