@@ -3,7 +3,7 @@
 This document describes how Intersection Lab is put together. It covers what each Rust
 source file does, how the code is split into layers, and how those layers work together
 during a simulation step, a corridor run, a cooperative crossing, a benchmark and a
-training run. It describes the code on `main`: version 0.8.3.
+training run. It describes the code on `main`: version 0.9.0.
 Section 9.4 is an illustrated tour of the app's window, and Appendix A says how the
 screenshots were made.
 
@@ -2635,12 +2635,12 @@ on the other at the same place, by the next vehicle to get there (§6.11).
 
 This section goes through every part of the window: what it shows, how to read it and
 which code produces it. The screenshots come from the desktop app in its default
-1600 × 1000 window (the smallest it allows is 1100 × 700). They show the app after
-version 0.8.3, once it had moved to egui 0.38: every capture was taken again with that
-code, and a picture that came out the same as before was left as it was. They were taken
-with the scripted-screenshot settings of Appendix A, two simulated minutes into the
-default scenario unless a caption says otherwise. The browser version looks the same,
-without the *Save weights* buttons and training commands of the learning panels.
+1600 × 1000 window (the smallest it allows is 1100 × 700). They show version 0.9.0, the
+first on egui 0.38: every capture was taken again with its code, and a picture that came
+out the same as before was left as it was. They were taken with the scripted-screenshot
+settings of Appendix A, two simulated minutes into the default scenario unless a caption
+says otherwise. The browser version looks the same, without the *Save weights* buttons
+and training commands of the learning panels.
 
 #### The window at a glance
 
@@ -3518,7 +3518,7 @@ gap policy comparison: batches with fail-safe, mitigated and nominal gaps at 27.
 #### About
 
 <img src="images/architecture/about-window.png" width="618" alt="About window:
-Intersection Lab 0.8.3, its description, copyright, dual MIT and Apache 2.0 license, the
+Intersection Lab 0.9.0, its description, copyright, dual MIT and Apache 2.0 license, the
 repository link and the start of the third-party license notices">
 
 The About window shows:

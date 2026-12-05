@@ -4841,7 +4841,7 @@ SOFTWARE.
 
 Used by:
 
-* intersection-lab 0.8.3 (https://github.com/schreck61/intersection-lab)
+* intersection-lab 0.9.0 (https://github.com/schreck61/intersection-lab)
 
 ```text
 MIT License
