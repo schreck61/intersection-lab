@@ -1294,10 +1294,10 @@ Apache License
 
 Used by:
 
-* ab_glyph 0.2.32 (https://github.com/alexheretic/ab-glyph)
+* ab_glyph 0.2.33 (https://github.com/alexheretic/ab-glyph)
 * ab_glyph_rasterizer 0.1.10 (https://github.com/alexheretic/ab-glyph)
 * accesskit_winit 0.34.2 (https://github.com/AccessKit/accesskit)
-* owned_ttf_parser 0.25.1 (https://github.com/alexheretic/owned-ttf-parser)
+* owned_ttf_parser 0.25.3 (https://github.com/alexheretic/owned-ttf-parser)
 * spirv 0.4.0+sdk-1.4.341.0 (https://github.com/gfx-rs/rspirv)
 
 ```text
@@ -5304,10 +5304,10 @@ Used by:
 * rustix 1.1.6 (https://github.com/bytecodealliance/rustix)
 * rustversion 1.0.23 (https://github.com/dtolnay/rustversion)
 * send_wrapper 0.6.0 (https://github.com/thk1/send_wrapper)
-* serde 1.0.229 (https://github.com/serde-rs/serde)
-* serde_core 1.0.229 (https://github.com/serde-rs/serde)
-* serde_derive 1.0.229 (https://github.com/serde-rs/serde)
-* serde_json 1.0.154 (https://github.com/serde-rs/json)
+* serde 1.0.230 (https://github.com/serde-rs/serde)
+* serde_core 1.0.230 (https://github.com/serde-rs/serde)
+* serde_derive 1.0.230 (https://github.com/serde-rs/serde)
+* serde_json 1.0.157 (https://github.com/serde-rs/json)
 * serde_repr 0.1.21 (https://github.com/dtolnay/serde-repr)
 * simd_cesu8 1.2.0 (https://github.com/seancroach/simd_cesu8)
 * smol_str 0.2.2 (https://github.com/rust-analyzer/smol_str)
