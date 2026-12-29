@@ -9,7 +9,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 out=THIRD_PARTY_LICENSES.md
 tmp=$(mktemp)
-trap 'rm -f "$tmp"' EXIT
+trap 'rm -f "$tmp" "$tmp.diff"' EXIT
 
 cargo about generate --locked packaging/about.hbs -o "$tmp"
 
@@ -34,8 +34,11 @@ fi
 tr -d '\r' < "$tmp" > "$tmp.lf" && mv "$tmp.lf" "$tmp"
 
 if [ "${1:-}" = "--check" ]; then
-    if ! diff -q "$tmp" "$out" > /dev/null; then
+    if ! diff -u "$out" "$tmp" > "$tmp.diff"; then
         echo "$out is out of date: run packaging/licenses.sh and commit the result" >&2
+        # Show where the committed file and a fresh one part ways, so a failure that
+        # happens on one machine only can be read from its log.
+        head -n 80 "$tmp.diff" >&2
         exit 1
     fi
     echo "$out is up to date"
