@@ -128,7 +128,7 @@ impl GapStudy {
         // When a vehicle's front crossed mark `s` on the link it is on now, if it did so
         // this step.
         let crossed =
-            |v: &Vehicle, s: f64| (v.prev_s < s && s <= v.s).then(|| t - dt * (v.s - s) / (v.s - v.prev_s));
+            |v: &Vehicle, s: f64| (v.prev_s < s && s <= v.s).then_some(t - dt * (v.s - s) / (v.s - v.prev_s));
         let mut went = Vec::new();
         for (i, v) in sim.vehicles.iter().enumerate() {
             let rank = Self::yielding_rank(sim, v);
