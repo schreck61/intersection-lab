@@ -4358,7 +4358,7 @@ THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR I
 
 Used by:
 
-* epaint_default_fonts 0.38.0 (https://github.com/emilk/egui/tree/main/crates/epaint_default_fonts)
+* epaint_default_fonts 0.38.1 (https://github.com/emilk/egui/tree/main/crates/epaint_default_fonts)
 
 ```text
 MIT License
@@ -4883,14 +4883,14 @@ Used by:
 * block2 0.6.2 (https://github.com/madsmtm/objc2)
 * dispatch 0.2.0 (http://github.com/SSheldon/rust-dispatch)
 * dpi 0.1.2 (https://github.com/rust-windowing/winit)
-* ecolor 0.38.0 (https://github.com/emilk/egui)
-* eframe 0.38.0 (https://github.com/emilk/egui/tree/main/crates/eframe)
-* egui-wgpu 0.38.0 (https://github.com/emilk/egui/tree/main/crates/egui-wgpu)
-* egui-winit 0.38.0 (https://github.com/emilk/egui/tree/main/crates/egui-winit)
-* egui 0.38.0 (https://github.com/emilk/egui)
-* egui_system_font_provider 0.38.0 (https://github.com/emilk/egui/tree/main/crates/egui_system_font_provider)
-* emath 0.38.0 (https://github.com/emilk/egui/tree/main/crates/emath)
-* epaint 0.38.0 (https://github.com/emilk/egui/tree/main/crates/epaint)
+* ecolor 0.38.1 (https://github.com/emilk/egui)
+* eframe 0.38.1 (https://github.com/emilk/egui/tree/main/crates/eframe)
+* egui-wgpu 0.38.1 (https://github.com/emilk/egui/tree/main/crates/egui-wgpu)
+* egui-winit 0.38.1 (https://github.com/emilk/egui/tree/main/crates/egui-winit)
+* egui 0.38.1 (https://github.com/emilk/egui)
+* egui_system_font_provider 0.38.1 (https://github.com/emilk/egui/tree/main/crates/egui_system_font_provider)
+* emath 0.38.1 (https://github.com/emilk/egui/tree/main/crates/emath)
+* epaint 0.38.1 (https://github.com/emilk/egui/tree/main/crates/epaint)
 * jni-macros 0.22.4 (https://github.com/jni-rs/jni-rs)
 * jni-sys-macros 0.4.1 (https://github.com/jni-rs/jni-sys)
 * jni 0.22.4 (https://github.com/jni-rs/jni-rs)
@@ -6026,7 +6026,7 @@ THE SOFTWARE.
 
 Used by:
 
-* epaint_default_fonts 0.38.0 (https://github.com/emilk/egui/tree/main/crates/epaint_default_fonts)
+* epaint_default_fonts 0.38.1 (https://github.com/emilk/egui/tree/main/crates/epaint_default_fonts)
 
 ```text
 This Font Software is licensed under the SIL Open Font License,
@@ -6128,7 +6128,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 Used by:
 
-* epaint_default_fonts 0.38.0 (https://github.com/emilk/egui/tree/main/crates/epaint_default_fonts)
+* epaint_default_fonts 0.38.1 (https://github.com/emilk/egui/tree/main/crates/epaint_default_fonts)
 
 ```text
 -------------------------------
